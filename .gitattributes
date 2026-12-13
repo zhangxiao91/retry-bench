@@ -1,0 +1,5 @@
+*.zip binary
+*.csv text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+docs/report.zh-CN.html linguist-generated=true

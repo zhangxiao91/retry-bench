@@ -1,0 +1,13 @@
+/build/
+/runs/
+.venv/
+.env
+.env.*
+*.safetensors
+*.ckpt
+*.pt
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store

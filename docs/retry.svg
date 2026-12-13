@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 396" role="img" aria-labelledby="title desc">
+<title id="title">Change in retry success after reward-only training</title>
+<desc id="desc">Paired change in percentage points, with 95% menu bootstrap intervals. After a route is blocked, explicit revision gains 11.26 points and removing the blocked option from the original distribution gains 19.99.</desc>
+<rect width="920" height="396" fill="#fafaf6" rx="14"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#173634">
+<text x="28" y="39" font-size="23" font-weight="bold">A valid first choice is no longer available.</text>
+<text x="28" y="66" font-size="15" fill="#48605e">Change in the chance of finding another valid option · percentage points · 95% paired bootstrap intervals</text>
+<line x1="305" y1="90" x2="305" y2="345" stroke="#dce3dd"/>
+<text x="305" y="369" font-size="14" text-anchor="middle">-10</text>
+<line x1="395" y1="90" x2="395" y2="345" stroke="#8da5a1"/>
+<text x="395" y="369" font-size="14" text-anchor="middle">0</text>
+<line x1="485" y1="90" x2="485" y2="345" stroke="#dce3dd"/>
+<text x="485" y="369" font-size="14" text-anchor="middle">+10</text>
+<line x1="575" y1="90" x2="575" y2="345" stroke="#dce3dd"/>
+<text x="575" y="369" font-size="14" text-anchor="middle">+20</text>
+<text x="672" y="102" font-size="14" text-anchor="end" fill="#48605e">Before</text>
+<text x="773" y="102" font-size="14" text-anchor="end" fill="#48605e">After</text>
+<text x="883" y="102" font-size="14" text-anchor="end" fill="#48605e">Change</text>
+<text x="28" y="156" font-weight="bold" font-size="16">Routes</text>
+<text x="152" y="132" font-size="15">Redraw</text><line x1="332.34" x2="392.74" y1="127" y2="127" stroke="#af4724" stroke-width="2.5"/><circle cx="362.32" cy="127" r="4.8" fill="#af4724"/>
+<text x="672" y="132" font-size="15" text-anchor="end" fill="#173634">14.83%</text>
+<text x="773" y="132" font-size="15" text-anchor="end" fill="#173634">11.20%</text>
+<text x="883" y="132" font-size="15" text-anchor="end" fill="#af4724">-3.63</text>
+<text x="152" y="153" font-size="15">Revise</text><line x1="469.10" x2="525.73" y1="148" y2="148" stroke="#087769" stroke-width="2.5"/><circle cx="496.35" cy="148" r="4.8" fill="#087769"/>
+<text x="672" y="153" font-size="15" text-anchor="end" fill="#173634">51.28%</text>
+<text x="773" y="153" font-size="15" text-anchor="end" fill="#173634">62.54%</text>
+<text x="883" y="153" font-size="15" text-anchor="end" fill="#087769">+11.26</text>
+<text x="152" y="174" font-size="15">Mask</text><line x1="532.20" x2="614.25" y1="169" y2="169" stroke="#087769" stroke-width="2.5"/><circle cx="574.92" cy="169" r="4.8" fill="#087769"/>
+<text x="672" y="174" font-size="15" text-anchor="end" fill="#173634">61.74%</text>
+<text x="773" y="174" font-size="15" text-anchor="end" fill="#173634">81.73%</text>
+<text x="883" y="174" font-size="15" text-anchor="end" fill="#087769">+19.99</text>
+<path d="M28 192H891" stroke="#dce3dd"/>
+<text x="28" y="238" font-weight="bold" font-size="16">Printing</text>
+<text x="152" y="214" font-size="15">Redraw</text><line x1="367.96" x2="396.26" y1="209" y2="209" stroke="#af4724" stroke-width="2.5"/><circle cx="382.35" cy="209" r="4.8" fill="#af4724"/>
+<text x="672" y="214" font-size="15" text-anchor="end" fill="#173634">6.59%</text>
+<text x="773" y="214" font-size="15" text-anchor="end" fill="#173634">5.18%</text>
+<text x="883" y="214" font-size="15" text-anchor="end" fill="#af4724">-1.41</text>
+<text x="152" y="235" font-size="15">Revise</text><line x1="411.44" x2="440.32" y1="230" y2="230" stroke="#087769" stroke-width="2.5"/><circle cx="425.36" cy="230" r="4.8" fill="#087769"/>
+<text x="672" y="235" font-size="15" text-anchor="end" fill="#173634">64.82%</text>
+<text x="773" y="235" font-size="15" text-anchor="end" fill="#173634">68.20%</text>
+<text x="883" y="235" font-size="15" text-anchor="end" fill="#087769">+3.37</text>
+<text x="152" y="256" font-size="15">Mask</text><line x1="365.74" x2="412.02" y1="251" y2="251" stroke="#af4724" stroke-width="2.5"/><circle cx="388.81" cy="251" r="4.8" fill="#af4724"/>
+<text x="672" y="256" font-size="15" text-anchor="end" fill="#173634">70.92%</text>
+<text x="773" y="256" font-size="15" text-anchor="end" fill="#173634">70.23%</text>
+<text x="883" y="256" font-size="15" text-anchor="end" fill="#af4724">-0.69</text>
+<path d="M28 274H891" stroke="#dce3dd"/>
+<text x="28" y="320" font-weight="bold" font-size="16">Classes</text>
+<text x="152" y="296" font-size="15">Redraw</text><line x1="367.93" x2="388.41" y1="291" y2="291" stroke="#af4724" stroke-width="2.5"/><circle cx="378.51" cy="291" r="4.8" fill="#af4724"/>
+<text x="672" y="296" font-size="15" text-anchor="end" fill="#173634">6.28%</text>
+<text x="773" y="296" font-size="15" text-anchor="end" fill="#173634">4.45%</text>
+<text x="883" y="296" font-size="15" text-anchor="end" fill="#af4724">-1.83</text>
+<text x="152" y="317" font-size="15">Revise</text><line x1="370.49" x2="387.49" y1="312" y2="312" stroke="#af4724" stroke-width="2.5"/><circle cx="378.89" cy="312" r="4.8" fill="#af4724"/>
+<text x="672" y="317" font-size="15" text-anchor="end" fill="#173634">63.76%</text>
+<text x="773" y="317" font-size="15" text-anchor="end" fill="#173634">61.97%</text>
+<text x="883" y="317" font-size="15" text-anchor="end" fill="#af4724">-1.79</text>
+<text x="152" y="338" font-size="15">Mask</text><line x1="336.32" x2="366.05" y1="333" y2="333" stroke="#af4724" stroke-width="2.5"/><circle cx="351.42" cy="333" r="4.8" fill="#af4724"/>
+<text x="672" y="338" font-size="15" text-anchor="end" fill="#173634">57.63%</text>
+<text x="773" y="338" font-size="15" text-anchor="end" fill="#173634">52.79%</text>
+<text x="883" y="338" font-size="15" text-anchor="end" fill="#af4724">-4.84</text>
+</g></svg>
