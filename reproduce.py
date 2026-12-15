@@ -11,6 +11,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "build"
 TABLES = {
+    "scale/temperature.csv": "temperature.csv",
+    "scale/paired_transfer.csv": "paired_transfer.csv",
+    "scale/crossover.csv": "crossover.csv",
+    "scale/pilot_gap.csv": "pilot_gap.csv",
     "fixed_stats/retry_contrasts.csv": "retry_contrasts.csv",
     "fixed_stats/grouped.csv": "grouped.csv",
     "fixed_stats/seeds.csv": "seeds.csv",
@@ -86,6 +90,9 @@ def run():
     call("figure")
     call("render")
     call("validate")
+    subprocess.run(
+        [sys.executable, "-B", str(ROOT / "scale/study.py")], cwd=ROOT, check=True
+    )
     check_tables()
     print(f"Report: {OUT / 'report.zh-CN.html'}")
 

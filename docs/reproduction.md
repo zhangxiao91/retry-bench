@@ -9,7 +9,7 @@ python3 -m unittest discover -s tests -v
 python3 reproduce.py
 ```
 
-The command copies the scored datasets into `build/`, checks the choices against the text, re-estimates all primary comparisons, runs a second independent implementation, and checks seven compact tables in [results](../results). It regenerates `build/retry.svg` and `build/report.zh-CN.html`. The full per-item results stay in `build/fixed_stats/`. Existing files with those names under `build/` are overwritten. The original data and tracked tables stay unchanged.
+The command copies the scored datasets into `build/`, checks the choices against the text, re-estimates all primary comparisons, runs a second independent implementation, and checks eleven compact tables in [results](../results). It regenerates `build/retry.svg` and `build/report.zh-CN.html`. The full per-item results stay in `build/fixed_stats/`. Existing files with those names under `build/` are overwritten. The original data and tracked tables stay unchanged.
 
 | Question | Where to look |
 |---|---|
@@ -49,6 +49,24 @@ python3 analysis/retry_comparison.py runs/main runs/main/paired
 Use `runs/full` in the scoring command if you used the full protocol. The studies originally ran as individual scripts in a shared Colab session. The joined launcher packages that sequence for convenience. GPU kernels, hardware and library versions can affect training and generation. The offline check validates the archived observations without retraining.
 
 No checkpoint or adapter binaries are distributed here. Check the model cards before downloading or redistributing weights, especially [NVIDIA’s noncommercial terms](https://huggingface.co/nvidia/Nemotron-Research-Reasoning-Qwen-1.5B).
+
+## Paired station study
+
+The offline check above also rebuilds the [station results](../results/paired_transfer.csv) from all four saved archives. To run just that analysis, use the first command below. The second also saves the per-menu metrics.
+
+```sh
+python3 scale/study.py
+python3 scale/paired_metrics.py data/paired_*.zip data/reverse_*.zip --out build/items
+```
+
+The optional GPU replay uses the same software as the pilot and downloads both pinned Qwen2.5 revisions. To retrain all twelve adapters and score them, run the following from the repository root.
+
+```sh
+python3 scale/replay.py --output runs/stations
+python3 scale/study.py --data runs/stations --out build/retrained
+```
+
+The recorded study reused three original 1.5B adapters for training alphabet A. To do the same, supply `--adapters` pointing to their parent directory. The other nine were trained in the new GPU session. The analysis always reads the pilot comparison from the distributed `data/control.zip`. The GPU stages ran in one live session. The combined replay launcher has not been rerun end to end.
 
 ## 中文快速说明
 

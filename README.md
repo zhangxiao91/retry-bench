@@ -6,6 +6,16 @@
 
 A route from Q to W via S works. Then S closes. A useful second answer has to avoid S **and** still get from Q to W.
 
+## New study · Eight attempts, two routes
+
+We tested 540 new route menus in two alphabets, crossing training and test alphabets at two Qwen2.5-Instruct sizes with three training seeds. **First-answer accuracy rose in all eight cells, while the chance of finding two different valid routes in eight independent draws fell in every cell.** On the original alphabet, 0.5B improved from 59.70% to 90.99% on the first draw. Its two-route coverage fell from 85.74% to 41.37%. The latter probability is computed exactly from the six option scores. Uniform guessing gets 89.08% on this coverage measure and only 50% first-answer accuracy.
+
+We also reversed the training alphabet. The larger shortfall of conversational revision against masking stayed with the same test alphabet. Intervals for the matched-versus-crossed difference include zero at both sizes under each policy’s own first-choice weights.
+
+[Study in Chinese](docs/paired-transfer.zh-CN.md) · [Cell estimates](results/paired_transfer.csv) · [Crossover](results/crossover.csv) · [Decoding temperature](results/temperature.csv) · [Reproduction](docs/reproduction.md#paired-station-study)
+
+## Original pilot
+
 This pilot compares three ways to get another valid answer from the same starting point. On route selection, training for correctness made explicit revision more successful. A simpler procedure gained even more by deleting the unavailable choice from the original distribution and sampling again.
 
 ![Paired changes in the success of three retry policies on route, printing and class selection menus](docs/retry.svg)
