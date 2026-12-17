@@ -1,6 +1,6 @@
 # Retry Bench
 
-[English](README.md) · [交互报告](docs/report.zh-CN.html) · [方法与文献](docs/methods.zh-CN.md) · [复现说明](docs/reproduction.md)
+[English](README.md) · [交互报告](docs/report.zh-CN.html) · [方法与文献](docs/methods.zh-CN.md) · [复现说明](docs/reproduction.md) · [MIT 许可](LICENSE)
 
 从 Q 出发，经过 S 到 W，原先走得通。现在 S 封路了。再问一次，模型能不能找到另一条同样到达 W 的路？
 
@@ -46,3 +46,7 @@ python3 reproduce.py
 主实验采用 Qwen2.5-1.5B-Instruct，比较两个训练目标，每个目标用三个训练种子。我们另外跑了四段路线、中文开放题和公开模型。开放题只有 24 道，公开模型完成输出的比例相差很大。现在还不能据此判断强化学习是否普遍降低日常创造力。
 
 [全部配对比较](results/retry_contrasts.csv) · [各训练种子](results/seeds.csv) · [公开模型输出情况](results/format_check.csv) · [数据目录](data/README.md)
+
+## 许可
+
+本项目的原创代码、文档和评测材料采用 [MIT 许可](LICENSE)。第三方模型和依赖项沿用各自的许可。

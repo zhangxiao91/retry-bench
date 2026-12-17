@@ -2,7 +2,7 @@
 
 **When the first answer was right, what happens if it stops being an option?**
 
-[中文研究摘要](README.zh-CN.md) · [Methods](docs/methods.md) · [Interactive report in Chinese](docs/report.zh-CN.html) · [Reproduce](docs/reproduction.md) · [Results](results/retry_contrasts.csv)
+[中文研究摘要](README.zh-CN.md) · [Methods](docs/methods.md) · [Interactive report in Chinese](docs/report.zh-CN.html) · [Reproduce](docs/reproduction.md) · [Results](results/retry_contrasts.csv) · [MIT License](LICENSE)
 
 A route from Q to W via S works. Then S closes. A useful second answer has to avoid S **and** still get from Q to W.
 
@@ -59,3 +59,7 @@ The [supplementary experiments](docs/methods.md#supplementary-experiments) cover
 ## Related work
 
 [Yue et al.](https://arxiv.org/abs/2504.13837) and [ProRL](https://arxiv.org/abs/2505.24864) motivate the distinction between average performance and coverage. [ModeBench](https://arxiv.org/abs/2610.11064) defines the same pairwise correct-mode diversity used here. [NoveltyBench](https://arxiv.org/abs/2504.05228) studies repeated and in-context generation. [Zheng et al.](https://arxiv.org/abs/2309.03882) study multiple-choice order effects. Our question is how the estimated gain changes when the same withdrawn option is evaluated against both redraw and masking.
+
+## License
+
+The original code, documentation and benchmark materials are available under the [MIT License](LICENSE). Third-party models and dependencies retain their respective licenses.
